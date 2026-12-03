@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1796275209,
+    "type": "UNOFFICIAL",
+    "version": "1.0",
+    "files": [
+      {
+        "filename": "BlueOS-1.0-alioth-20261203.zip",
+        "url": "https://github.com/6vtini/BlueOS-PocoF3-alioth/releases/download/v1.0-20261203/BlueOS-1.0-alioth-20261203.zip",
+        "size": 1792278472,
+        "sha256": "3d8c22888126b2cdbe1c234ccf9770f8773e3e6cb7627f8516ca3b17ee05880a",
+        "os_sdk_level": 37,
+        "os_patch_level": "2026-10-01",
+        "ota_property_files": "payload_metadata.bin:4580:150369,payload.bin:4580:1792270459,payload_properties.txt:1792275097:156,apex_info.pb:2038:1448,care_map.pb:3533:1000,metadata:69:695,metadata.pb:832:1158"
+      }
+    ]
+  }
+]
